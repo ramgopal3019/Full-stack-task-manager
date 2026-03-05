@@ -1,0 +1,86 @@
+body{
+font-family: Arial, Helvetica, sans-serif;
+background:#f0f2f5;
+margin:0;
+padding:0;
+}
+
+.container{
+width:400px;
+margin:80px auto;
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+text-align:center;
+}
+
+h1{
+margin-bottom:20px;
+}
+
+.task-form{
+display:flex;
+gap:10px;
+}
+
+input{
+flex:1;
+padding:10px;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+button{
+padding:10px 15px;
+background:#007bff;
+border:none;
+color:white;
+border-radius:5px;
+cursor:pointer;
+}
+
+button:hover{
+background:#0056b3;
+}
+
+.task-list{
+list-style:none;
+padding:0;
+margin-top:20px;
+}
+
+.task-list li{
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:#fafafa;
+padding:10px;
+margin-bottom:10px;
+border-radius:5px;
+}
+
+.actions a{
+margin-left:10px;
+text-decoration:none;
+padding:5px 10px;
+border-radius:4px;
+font-size:14px;
+}
+
+.edit{
+background:#28a745;
+color:white;
+}
+
+.delete{
+background:#dc3545;
+color:white;
+}
+
+.back{
+display:inline-block;
+margin-top:20px;
+text-decoration:none;
+color:#007bff;
+}

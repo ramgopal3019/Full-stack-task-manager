@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Task Manager</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Task Manager</h1>
+
+<form action="/add" method="POST" class="task-form">
+
+<input type="text" name="task" placeholder="Enter new task..." required>
+
+<button type="submit">Add Task</button>
+
+</form>
+
+
+<ul class="task-list">
+
+{% for task in tasks %}
+
+<li>
+
+<span>{{ task.task }}</span>
+
+<div class="actions">
+<a class="edit" href="/update/{{task.id}}">Edit</a>
+<a class="delete" href="/delete/{{task.id}}">Delete</a>
+</div>
+
+</li>
+
+{% endfor %}
+
+</ul>
+
+</div>
+
+</body>
+</html>
